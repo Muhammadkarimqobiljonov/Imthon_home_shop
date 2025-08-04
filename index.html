@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <img src="./img/logo.png" alt="img">
+                </div>
+
+                <div class="head_nav">
+                    <div class="dropdown">
+                        <div class="dropdown-toggle">
+                            Narx bo'yicha
+                        </div>
+                        <div class="dropdown-menu">
+                            <div>Aralash</div>
+                            <div>Qimmat</div>
+                            <div>Arzon</div>
+                        </div>
+                    </div>
+
+                    <div class="dropdown">
+                        <div class="dropdown-toggle">
+                            <div class="img_katalog">
+                                <img src="./img/katalog.png" alt="img">
+                            </div>
+                            Katalog
+                        </div>
+                        <div class="dropdown-menu">
+                            <div>Barchasi</div>
+                            <div>Erkaklar uchun</div>
+                            <div>Ayollar uchun</div>
+                            <div>Bolalar uchun</div>
+                            <div>Mebellar</div>
+                            <div>Zargarlik</div>
+                            <div>Texnika</div>
+                        </div>
+                    </div>
+
+                    <div class="input_head">
+                        <input type="text" placeholder="Mahsulot nomini kiriting">
+                        <div class="input_img">
+                            <img src="./img/search.png" alt="img">
+                        </div>
+                    </div>
+
+                    <div class="login_head">
+                        <div class="first_login">
+                            <div class="img_login">
+                                <img src="./img/savat.png" alt="img">
+                            </div>
+                            <p>Savat</p>
+                        </div>
+                        <div class="first_login">
+                            <div class="img_login_">
+                                <img src="./img/login_man.png" alt="img">
+                            </div>
+                            <p>Login</p>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+        <div class="login-modal" id="loginModal">
+            <div class="login-box">
+                <span class="close-btn" id="closeLogin">✖</span>
+                <h2>Login</h2>
+                <input type="text" placeholder="Ismingizni kiriting" id="username">
+                <input type="password" placeholder="Parolingizni kiriting" id="password">
+                <button id="loginBtn">Kirish</button>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="container">
+        <div class="box_main">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper mySwiper">
+
+                    <div class="swiper-slide">
+                        <div class="box_S">
+                            <div class="text_s">
+                                <img src="./img/home_shop.png" alt="">
+                                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis ipsam fugiat
+                                    laudantium vero fuga commodi in tenetur aspernatur fugit quia?</p>
+                                <button>Home Shop</button>
+                            </div>
+                            <div class="img_s">
+                                <img style="width: 400px;" src="./img/swiper_logo.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide" style="background: url(./img/kanisaner.png) no-repeat center/cover;">
+                        <div class="box_S">
+
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+
+        <div class="main_main">
+
+            <a href="https://muhammadkarimqobiljonov.github.io/fast_food/">
+                <div class="main_box">
+                    <div class="box_img">
+                        <img class="first_img_m" src="./img/fast_food.png" alt="img">
+                    </div>
+                    <p>Fast Food taomlar</p>
+                </div>
+            </a>
+
+            <a href="https://muhammadkarimqobiljonov.github.io/cinema_Uz/">
+                <div class="main_box">
+                    <div class="box_img">
+                        <img class="second_img_m" src="./img/cinema.png" alt="img">
+                    </div>
+                    <p>Cinema website</p>
+                </div>
+            </a>
+
+            <a href="https://muhammadkarimqobiljonov.github.io/Home_Shop_Uz/">
+                <div class="main_box">
+                    <div class="box_img">
+                        <img class="second_img_m" src="./img/Mebellar.png" alt="img">
+                    </div>
+                    <p>Duradgorlik mehnati</p>
+                </div>
+            </a>
+
+            <a href="https://muhammadkarimqobiljonov.github.io/AI/">
+                <div class="main_box">
+                    <div class="box_img">
+                        <img style="width: 67px;" src="./img/Ai_logo.png" alt="img">
+                    </div>
+                    <p>AI </p>
+                </div>
+            </a>
+
+
+
+        </div>
+    </main>
+    <section class="container">
+        <div class="box_sec">
+
+            <div class="cardss" id="Erkaklar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img src="./img/swiper_logo.png" alt="img"></div>
+                        <div class="swiper-slide swiperss-slide"><img style="width: 160px; margin-left: 40px;"
+                                src="./img/2-kiyim.png" alt=""></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Yengil kiyimlar</p>
+                    <p class="monthly-pay">250.000 so'm</p>
+                    <p class="description">Maktab va ko'chaga kiyish uchun kiyimlar...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Erkaklar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="margin-bottom: 100px; width: 180px; margin-left: 30px;"
+                                src="https://i.postimg.cc/BnKZGZ6g/2.png" alt="img"></div>
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 160px; margin-left: 40px; margin-top: 30px;"
+                                src="https://i.postimg.cc/C1LX4Jn2/image-removebg-preview.png" alt=""></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Tepa past kiyim</p>
+                    <p class="monthly-pay">150.000 so'm</p>
+                    <p class="description">Ko'chaga kiyish uchun kiyimlar...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Erkaklar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 160px; margin-left: 40px; margin-top: 10px;"
+                                src="https://i.postimg.cc/FRwts31n/image-removebg-preview-1.png" alt="img"></div>
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 160px; margin-left: 40px; margin-top: 10px;"
+                                src="https://i.postimg.cc/RVRPgw45/image-removebg-preview-2.png" alt=""></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Ko'ylak</p>
+                    <p class="monthly-pay">99.000 so'm</p>
+                    <p class="description">Ko'chaga kiyish uchun ko'ylak...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Erkaklar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 190px; margin-left: 28px; margin-top: 10px;"
+                                src="https://i.postimg.cc/nzpjS9ng/image-removebg-preview-4.png" alt="img"></div>
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 180px; margin-left: 40px; margin-top: 20px;"
+                                src="https://i.postimg.cc/VsSrGwwY/image-removebg-preview-5.png" alt=""></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Futbolka past va tepa</p>
+                    <p class="monthly-pay">110.000 so'm</p>
+                    <p class="description">Ko'chaga kiyish uchun past tepa yozgi...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Erkaklar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 140px; margin-left: 55px; margin-top: 10px;"
+                                src="https://i.postimg.cc/nr1GbN6y/image-removebg-preview-6.png" alt="img"></div>
+                        <div class="swiper-slide swiperss-slide"><img style="width: 160px; margin-left: 40px;"
+                                src="https://i.postimg.cc/HWtwxDhK/image-removebg-preview-7.png" alt=""></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Kurtka va paltolar</p>
+                    <p class="monthly-pay">250.000 so'm</p>
+                    <p class="description">Sovuq kunlarda ko'chaga kiyish uchun kurtkalar...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div class="box_sec">
+
+            <div class="cardss" id="Erkaklar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 180px; margin-top: 50px; margin-left: 40px;"
+                                src="https://i.postimg.cc/JzK7DKLR/image-removebg-preview-9.png" alt="img"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">
+                        Krasofka</p>
+                    <p class="monthly-pay">150.000 so'm</p>
+                    <p class="description">Maktab va ko'chaga kiyish uchun yengil oyoq kiyimlar...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Erkaklar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 160px; margin-left: 40px; margin-top: 10px;"
+                                src="https://i.postimg.cc/yNgq1T6Q/image-removebg-preview-10.png" alt="img"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Futbolka</p>
+                    <p class="monthly-pay">50.000 so'm</p>
+                    <p class="description">Ko'chaga kiyish uchun kiyimlar...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Erkaklar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 170px; margin-left: 40px; margin-top: 20px;"
+                                src="https://i.postimg.cc/ZRxw49Ns/image-removebg-preview-11.png" alt="img"></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Shortik</p>
+                    <p class="monthly-pay">50.000 so'm</p>
+                    <p class="description">Issiq kun uchun arzon shortiklar...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Elektr">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 160px; margin-left: 30px; margin-top: 20px;"
+                                src="https://i.postimg.cc/JnYBNMC4/image-removebg-preview-12.png" alt="img"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Smartwatch</p>
+                    <p class="monthly-pay">150.000 so'm</p>
+                    <p class="description">Smartwach qulay arzno hamyonbob narxlarda..</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Elektr">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img style="margin-top: 30px; margin-left: 7px;"
+                                src="https://i.postimg.cc/9fr4csq6/image-removebg-preview-13.png" alt="img"></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Notebook</p>
+                    <p class="monthly-pay">5.450.000 so'm</p>
+                    <p class="description">IT sohasi uchun kodlash dasturlash uchun...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+
+
+
+        </div>
+
+
+        <div class="box_sec">
+
+            <div class="cardss" id="Ayollar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 180px; margin-top: 5px; margin-left: 40px;"
+                                src="https://i.postimg.cc/63g1LXwq/image-removebg-preview-14.png" alt="img"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">
+                        Futbolka</p>
+                    <p class="monthly-pay">50.000 so'm</p>
+                    <p class="description">ko'chaga kiyish uchun arzon Futbolka...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Ayollar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 190px; margin-left: 35px; margin-top: 50px;"
+                                src="https://i.postimg.cc/WpZ9LxTm/image-removebg-preview-15.png" alt="img"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Poaybzal</p>
+                    <p class="monthly-pay">100.000 so'm</p>
+                    <p class="description">Ko'chaga kiyish uchun oyoq kiyimlar...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Texnika">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 100px; margin-left: 80px; margin-top: 10px;"
+                                src="https://i.postimg.cc/7YVnqkcz/image-removebg-preview-16.png" alt="img"></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Soat</p>
+                    <p class="monthly-pay">120.000 so'm</p>
+                    <p class="description">Arzon sifatli kumush soatlar...</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Ayollar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 160px; margin-left: 40px; margin-top: 3px;"
+                                src="https://i.postimg.cc/g0vJPYtF/image-removebg-preview-17.png" alt="img"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Kurtka</p>
+                    <p class="monthly-pay">350.000 so'm</p>
+                    <p class="description">Kurtka sovuq kun uchun hamyonbob narxlarda..</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Ayollar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img style="margin-top: 20px; margin-left: 37px; width: 180px;"
+                                src="https://i.postimg.cc/7hbwbD9L/image-removebg-preview-18.png" alt="img"></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Sumka</p>
+                    <p class="monthly-pay">200.000 so'm</p>
+                    <p class="description">Lorem ipsum dolor sit amet consectetur....</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+
+
+
+        </div>
+
+                <div class="box_sec">
+
+            <div class="cardss" id="Zargarlik">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 180px; margin-top: 35px; margin-left: 40px;"
+                                src="https://i.postimg.cc/fTmsgzTb/image-removebg-preview-19.png" alt="img"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">
+                        Braslet
+                    <p class="monthly-pay">500.000 so'm</p>
+                    <p class="description">Lorem ipsum dolor, sit amet consectetur adipisicing.</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Texnika">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 150px; margin-left: 49px; margin-top: 20px;"
+                                src="https://i.postimg.cc/rs5HgpCX/image-removebg-preview-20.png" alt="img"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Iphone 14 pro max</p>
+                    <p class="monthly-pay">10.100.000 so'm</p>
+                    <p class="description">Lorem ipsum dolor sit amet consectetur.</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Zargarlik">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 160px; margin-left: 40px; margin-top: 40px;"
+                                src="https://i.postimg.cc/Cx24Bgkj/image-removebg-preview-21.png" alt="img"></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Braslet</p>
+                    <p class="monthly-pay">420.000 so'm</p>
+                    <p class="description">Lorem ipsum dolor sit amet consectetur.</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Bolalar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img
+                                style="width: 220px; margin-left: 20px; margin-top: 20px;"
+                                src="https://i.postimg.cc/v8PxHvWn/image-removebg-preview-22.png" alt="img"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Kurtka</p>
+                    <p class="monthly-pay">350.000 so'm</p>
+                    <p class="description">Kurtka sovuq kun uchun hamyonbob narxlarda..</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+            <div class="cardss" id="Bolalar">
+                <div class="swiperss swiper">
+                    <div class="swiper-wrapper wrapper-swiper">
+                        <div class="swiper-slide swiperss-slide"><img style="margin-top: 7px; margin-left: 40px; width: 170px;"
+                                src="https://i.postimg.cc/vmzH2Qhn/image-removebg-preview-23.png" alt="img"></div>
+                    </div>
+
+                </div>
+
+                <div class="infos">
+                    <p class="price-new">Kurtka</p>
+                    <p class="monthly-pay">200.000 so'm</p>
+                    <p class="description">Lorem ipsum dolor sit amet consectetur....</p>
+                    <p class="ratings">⭐ Coment</p>
+                    <button class="buttons">Sotib olish</button>
+                </div>
+            </div>
+
+
+
+
+        </div>
+
+
+
+        <!-- Modal oynasi -->
+        <div class="modals" id="commentModal">
+            <div class="modals-content">
+                <span class="closer">&times;</span>
+                <h2 class="modal-title">💬 Sharhingizni yozing</h2>
+                <textarea id="commentInput" rows="4" placeholder="Bu mahsulot haqida fikringiz..."></textarea>
+                <button id="submitComment">Yuborish</button>
+                <div id="commentList"></div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
